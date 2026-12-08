@@ -10,7 +10,7 @@ Enhancing Adventist worship in local languages.
 
 # Compilation
 
-Compiled: https://github.com/kisii-newlife-sda/knl-sda-compiled
+Compiled: https://github.com/kisii-newlife-sda/knl-compilation
 
 # VideoPsalm 
 Install VideoPsalm (free) and follow these 3 steps to start projecting;
