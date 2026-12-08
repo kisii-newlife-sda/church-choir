@@ -1,4 +1,4 @@
-# Kisii Newlife SDA Church Choir
+# Kisii Newlife SDA Church Choir Lyrics
 
 The repository contains all the 65 Kisii Newlife SDA Church Choir lyrics in different languages.
 
